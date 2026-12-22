@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "待取快递",
+    "description": "把快递取件短信整理成持久化的待取清单。阶段 1 只做短信入库、去重与查询：支持本机 HTTP Webhook 和 ntfy 话题轮询；默认不发送 QQ 提醒，也不读取手机定位。",
+    "detail": "docs/DETAIL.md"
+  }
+}

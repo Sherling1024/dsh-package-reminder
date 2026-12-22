@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Parcel with location pin">
+  <path d="M7 13.5 18 8l11 5.5v11L18 30 7 24.5z" fill="#C98A4B"/>
+  <path d="M7 13.5 18 19l11-5.5v11L18 30 7 24.5z" fill="#B77435"/>
+  <path d="M18 8v11" fill="none" stroke="#F1D7B5" stroke-width="1.6"/>
+  <path d="M25.5 5.5c-2.5 0-4.5 2-4.5 4.5 0 3.2 4.5 6.5 4.5 6.5s4.5-3.3 4.5-6.5c0-2.5-2-4.5-4.5-4.5z" fill="#3F7F73"/>
+  <circle cx="25.5" cy="10" r="1.7" fill="#F7F4EE"/>
+</svg>

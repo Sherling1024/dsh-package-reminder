@@ -1,0 +1,19 @@
+# dsh-package-reminder bundle patch
+#
+# 阶段 1：把转发来的快递短信整理成持久化的待取包裹状态。
+# 默认只监听本机回环地址的 HTTP Webhook；手机通过 ntfy 发布时，把 ntfy.enabled 改为 true。
+- insert:
+    - id: package-reminder
+      name: 'dsh-package-reminder'
+      config:
+        http:
+          enabled: true
+          host: '127.0.0.1'
+          port: 17654
+          token: ''
+        ntfy:
+          enabled: false
+          baseUrl: 'https://ntfy.sh'
+          topic: ''
+          token: ''
+          intervalMs: 15000

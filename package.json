@@ -1,0 +1,56 @@
+{
+  "name": "dsh-package-reminder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "把快递取件短信整理成持久化的待取清单。DSH 本地插件，第一阶段只做短信入库与查询，不发 QQ 提醒。",
+  "type": "module",
+  "license": "MIT",
+  "author": "Sherling1024",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sherling1024/dsh-package-reminder.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none test/*.test.mjs",
+    "test:watch": "node --test --test-isolation=none --watch test/*.test.mjs",
+    "test:cli": "node --test test/cli.test.mjs",
+    "check": "node --check index.js && node --check lib/sms-parser.js && node --check lib/package-store.js && node --check lib/ingest.js && node --check lib/http-server.js && node --check lib/ntfy.js",
+    "ingest": "node scripts/simulate-sms.mjs",
+    "list": "node scripts/list-packages.mjs",
+    "pick": "node scripts/mark-picked.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "scripts/",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale/",
+    "icon.svg",
+    "docs/"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "sms",
+    "package",
+    "reminder",
+    "ntfy"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Package pickup queue",
+    "description": "Turns parcel-pickup SMS messages into a persistent pickup queue. Phase 1 only ingests, deduplicates, and lists packages through a local HTTP webhook or ntfy topic polling; it sends no QQ reminders and does not read phone location.",
+    "detail": "docs/DETAIL.md"
+  }
+}
